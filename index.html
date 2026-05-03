@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lets Work Together? | DM Me! </title>
+    <link rel="icon" type="image/svg+xml" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 389.93" fill="%238b5cf6"><path d="M256.02 0C325.22 0 386 36.06 420.6 90.41h51.18c22.09 0 40.22 18.13 40.22 40.22v129c0 22.03-18.19 40.22-40.22 40.22h-51.39c-34.63 54.17-95.31 90.08-164.37 90.08-69.07 0-129.74-35.91-164.38-90.08H40.22C18.09 299.85 0 281.76 0 259.63v-129c0-22.15 18.07-40.22 40.22-40.22h51.22C126.04 36.06 186.82 0 256.02 0zM147.35 148.47h31.2l-14.62 93.31h-38.97l-6.87-34.34h-1.79l-6.72 34.34H70.62l-14.63-93.31h31.2l7.01 52.11h.9l10.75-52.11h22.84l10.6 52.11h.9l7.16-52.11zm99.51 58.08H217v12.93h36.58v22.3h-66.44v-93.31h65.69l-3.73 22.31H217v14.12h29.86v21.65zm20.52 35.23v-93.31h48.38c8.95 0 15.35 1.75 19.18 5.23 3.83 3.48 5.75 8.56 5.75 15.23s-1.22 11.81-3.66 15.45c-2.44 3.63-5.7 5.99-9.78 7.09v.9c12.04 2.09 18.07 10.3 18.07 24.63 0 7.47-1.99 13.46-5.97 17.99-3.99 4.53-10.11 6.79-18.37 6.79h-53.6zm41.51-37.17h-13.23v15.23h13.08c4.18 0 6.27-2.54 6.27-7.62 0-5.07-2.05-7.61-6.12-7.61zm-2.24-35.68h-10.99v13.88h10.84c3.78 0 5.67-2.31 5.67-6.94 0-4.63-1.84-6.94-5.52-6.94zm117.27 12.39v-11.29c-2.99-.5-7.82-.74-14.48-.74-6.67 0-14.98 1.04-24.94 3.13l-3.88-20.51c12.14-3.79 23.89-5.68 35.24-5.68 9.75 0 16.82.6 21.2 1.79 4.38 1.2 7.61 2.64 9.7 4.33 4.58 3.89 6.87 9.76 6.87 17.62 0 9.95-4.13 17.12-12.39 21.5v.75c9.85 4.08 14.78 11.49 14.78 22.24 0 5.28-.82 9.78-2.46 13.51-1.65 3.73-3.71 6.62-6.2 8.66s-5.77 3.66-9.86 4.85c-6.07 1.7-14.6 2.54-25.6 2.54-11 0-22.02-1.29-33.07-3.88l4.18-23.05c9.46 2.29 17.47 3.44 24.04 3.44s12.19-.3 16.87-.9v-11.14l-25.68-2.54V184.3l25.68-2.98zm-383.7-73h431.56c12.27 0 22.31 10.08 22.31 22.31v129c0 12.23-10.08 22.31-22.31 22.31H40.22c-12.23 0-22.31-10.04-22.31-22.31v-129c0-12.27 10.05-22.31 22.31-22.31zm206.02-19.61V34.03c-10.48 9.24-20.07 18.43-28.79 27.58-8.63 9.06-16.42 18.09-23.36 27.1h52.15zm149.01 212.84h-50.26c-17.23 24.83-38.92 46.81-61.85 66.4l1.98-.31c43.07-7 83.74-31.34 110.13-66.09zm-166.29 66.38c-22.91-19.57-44.62-41.57-61.82-66.38h-50.15c26.52 34.92 66.88 59.02 110.11 66.08l1.86.3zM116.79 88.71h53.24c8.01-11.46 17.27-22.96 27.79-34.49 9.77-10.71 20.64-21.46 32.62-32.24l-2.83.42c-43.25 6.73-84.3 31.35-110.82 66.31zm164.96-66.58c22.23 19.94 43.18 42.01 60.23 66.58h53.16c-27.54-36.22-68.52-59.84-113.39-66.58zm-15.98 11.9v54.68h52.15c-6.94-9.01-14.72-18.04-23.35-27.1-8.72-9.15-18.32-18.34-28.8-27.58zm0 267.52v55.49c19.99-16.6 38.98-35 55.02-55.49h-55.02zm-19.53 55.5v-55.5h-55.03c15.96 20.54 35.01 38.95 55.03 55.5z"/></svg>'>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles-confetti@2.12.0/tsparticles.confetti.bundle.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #050505;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+        }
+
+        .glow-text {
+            text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+        }
+
+        .gradient-btn {
+            background: linear-gradient(45deg, #6366f1, #a855f7);
+            transition: all 0.3s ease;
+        }
+
+        .gradient-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(168, 85, 247, 0.4);
+        }
+
+        #bg-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: -1;
+            width: 100%;
+            height: 100%;
+        }
+       
+    </style>
+</head>
+<body>
+
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="flex justify-between items-center p-8 max-w-7xl mx-auto">
+        <div class="text-2xl font-bold glow-text">WEB3.</div>
+        <div class="hidden md:flex gap-8 text-sm uppercase tracking-widest opacity-70">
+            <a href="#" class="hover:opacity-100 transition">Design</a>
+            <a href="#" class="hover:opacity-100 transition">Web3</a>
+            <a href="#" class="hover:opacity-100 transition">Privacy</a>
+            <a href="https://iths.online/" class="hover:opacity-100 transition">My Web!</a>
+        </div>
+       <a href="https://x.com/Harinand_404" target="_blank" rel="noopener noreferrer">
+  <button class="glass-card px-6 py-2 text-sm">
+    Connect
+  </button>
+</a>
+
+    </nav>
+
+    <!-- Hero Section -->
+    <main class="flex flex-col items-center justify-center min-height-[80vh] text-center px-4 mt-20">
+        <h1 class="text-5xl md:text-8xl font-bold mb-6 leading-tight">
+            The <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-purple-400">Human Touch</span> <br> for Web3.
+        </h1>
+        <p class="max-w-2xl text-lg md:text-xl opacity-60 mb-10 leading-relaxed">
+            Stop launching on templates. We build high-end 3D environments and 
+            glass-morphic interfaces for the next generation of legendary meme coins.
+        </p>
+        
+        <div class="glass-card p-1 items-center flex gap-2 mb-20">
+            <input type="text" placeholder="Your Telegram/X..." class="bg-transparent px-6 py-3 outline-none w-64 text-white">
+            <button onclick="celebrate()" class="gradient-btn px-8 py-3 rounded-2xl font-bold">Build Now</button>
+        </div>
+    </main>
+    <!-- Section 2: The Horizon Scroll (Showcase) -->
+<section class="py-20 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4">
+        <h2 class="text-4xl font-bold mb-12 opacity-80 uppercase tracking-tighter">Current Build: $100000 MeMe Coin Project!</h2>
+        <div class="glass-card p-12 relative overflow-hidden group">
+            <div class="absolute top-0 right-0 p-4 text-xs font-mono opacity-30">OFFLINE_AI_ACTIVE</div>
+            <div class="flex flex-col md:flex-row gap-10 items-center">
+                <div class="md:w-1/2">
+                    <div class="text-indigo-400 font-mono mb-2">// Edge Computing</div>
+                    <h3 class="text-3xl font-bold mb-4">Web3 Smart Contract!</h3>
+                    <p class="opacity-60 mb-6">Built with Solana Chain!. Engineering High-Performance On-Chain Reality.From DeFi protocols to NFT utility engines, I build secure, scalable solutions on Solana. Every project is crafted with Rust and Anchor, optimized for parallel execution and lightning-fast performance.</p>
+                    <div class="flex gap-4">
+                        <span class="px-3 py-1 border border-white/10 rounded-full text-xs">Next.JS</span>
+                        <span class="px-3 py-1 border border-white/10 rounded-full text-xs">Express.js</span>
+                        <span class="px-3 py-1 border border-white/10 rounded-full text-xs">Tailwind CSS</span>
+                    </div>
+                </div>
+                <div class="md:w-1/2 h-64 bg-gradient-to-br from-indigo-500/10 to-transparent rounded-xl border border-white/5 flex items-center justify-center relative">
+                    <!-- Visual representation of AI tracking -->
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="w-32 h-32 border-2 border-indigo-500/20 rounded-full animate-ping"></div>
+                    </div>
+                    <div class="z-10 text-6xl opacity-20">💥</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Section 3: The "Mind-Blower" Quote -->
+<section class="py-40 text-center">
+    <div class="max-w-4xl mx-auto px-4">
+        <h2 class="text-6xl md:text-8xl font-bold italic tracking-tighter opacity-10 hover:opacity-100 transition-opacity duration-700 cursor-default">
+            CODE IS ART. <br> PRIVACY IS A RIGHT.
+        </h2>
+    </div>
+</section>
+<!-- Section: Web3 Terminal (Real-time Feel) -->
+<section class="py-20">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="flex justify-between items-end mb-10">
+            <div>
+                <h2 class="text-indigo-400 font-mono text-sm mb-2">// BLOCKCHAIN_INTEGRATION</h2>
+                <h3 class="text-4xl font-bold">Web3 Architecture</h3>
+            </div>
+            <div class="hidden md:block glass-card px-4 py-2 text-[10px] font-mono animate-pulse">
+                STATUS: SYNCING_WITH_SOLANA_MAINNET...
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-4 gap-4">
+            <!-- Block 1 -->
+            <div class="glass-card p-6 border-l-4 border-indigo-500 hover:translate-x-2 transition-transform">
+                <div class="text-xs opacity-30 mb-4 font-mono">0x...71_PUZZLE_RESOLVED</div>
+                <h4 class="font-bold mb-2">Smart Contracts</h4>
+                <p class="text-xs opacity-50">Custom Rust & Anchor programs optimized for high-speed meme coin launches.</p>
+            </div>
+            <!-- Block 2 -->
+            <div class="glass-card p-6 border-l-4 border-purple-500 hover:translate-x-2 transition-transform">
+                <div class="text-xs opacity-30 mb-4 font-mono">METAPLEX_STANDARD</div>
+                <h4 class="font-bold mb-2">Dynamic NFTs</h4>
+                <p class="text-xs opacity-50">Generative assets with "Human Touch" aesthetics and on-chain metadata.</p>
+            </div>
+            <!-- Block 3 -->
+            <div class="glass-card p-6 border-l-4 border-pink-500 hover:translate-x-2 transition-transform">
+                <div class="text-xs opacity-30 mb-4 font-mono">WALLET_ADAPTER_v3</div>
+                <h4 class="font-bold mb-2">Wallet Connect</h4>
+                <p class="text-xs opacity-50">Seamless integration with Phantom, Solflare, and Ledger for secure trading.</p>
+            </div>
+            <!-- Block 4 -->
+            <div class="glass-card p-6 border-l-4 border-blue-500 hover:translate-x-2 transition-transform">
+                <div class="text-xs opacity-30 mb-4 font-mono">DEFI_AGGREGATOR</div>
+                <h4 class="font-bold mb-2">Tokenomics</h4>
+                <p class="text-xs opacity-50">Liquidity locking, tax mechanics, and automated burn schedules.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Section: The Ecosystem Grid (Visual Utility) -->
+<section class="py-20 bg-gradient-to-b from-transparent via-indigo-500/5 to-transparent">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="glass-card p-1 text-center py-20 relative">
+            <!-- Decorative "Orb" behind text -->
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-purple-600/20 blur-[120px] rounded-full"></div>
+            
+            <h2 class="text-5xl font-bold mb-8 relative z-10">Built for the <span class="glow-text text-indigo-300">Legacy.</span></h2>
+            
+            <div class="grid md:grid-cols-2 gap-12 text-left max-w-4xl mx-auto mt-12 relative z-10">
+                <div class="flex gap-6">
+                    <div class="text-3xl text-indigo-400">₿</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-1">Ultra-Low Latency</h4>
+                        <p class="opacity-50 text-sm">Lightweight code ensures your community doesn't lose the "pump" because of a slow site.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <div class="text-3xl text-purple-400">📜</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-1">MonaSol Legacy</h4>
+                        <p class="opacity-50 text-sm">Experience in high-volume Solana projects. We know how to handle the heat of a trending launch.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Special Animation Styles (Add to your <style> section) -->
+<style>
+    /* ... existing styles ... */
+    
+    .floating-card {
+        transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1), opacity 1.2s ease;
+        opacity: 0;
+    }
+    
+    .from-left { transform: translateX(-100px); }
+    .from-right { transform: translateX(100px); }
+    .from-bottom { transform: translateY(100px); }
+
+    .exploded-view-active .floating-card {
+        transform: translate(0, 0) !important;
+        opacity: 1 !important;
+    }
+
+    @keyframes gridPulse {
+        0% { opacity: 0.1; }
+        50% { opacity: 0.3; }
+        100% { opacity: 0.1; }
+    }
+    
+    .grid-bg-animated {
+        background-image: linear-gradient(rgba(99, 102, 241, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(99, 102, 241, 0.1) 1px, transparent 1px);
+        background-size: 50px 50px;
+        animation: gridPulse 8s infinite ease-in-out;
+    }
+</style>
+
+<!-- ============================================= -->
+<!-- Section 1: Dynamic RPC Terminal (Live Feel) -->
+<!-- ============================================= -->
+<section class="py-32 relative overflow-hidden grid-bg-animated">
+    <div class="max-w-7xl mx-auto px-4 relative z-10">
+        <div class="flex flex-col md:flex-row gap-12 items-center">
+            <div class="md:w-1/3">
+                <h2 class="text-indigo-400 font-mono text-sm mb-2">// SOLANA_MAINNET_FEED</h2>
+                <h3 class="text-4xl font-bold mb-6">Real-time RPC Data</h3>
+                <p class="opacity-60 mb-10">Watch the raw pulse of the chain. This simulator mimics the structure of an active node connection, displaying block updates and transaction signatures.</p>
+                <div class="flex items-center gap-3">
+                    <div class="w-3 h-3 bg-green-500 rounded-full animate-pulse"></div>
+                    <span class="text-sm font-mono opacity-80">CONNECTION: STABLE</span>
+                </div>
+            </div>
+
+            <div class="md:w-2/3 w-full">
+                <div class="glass-card font-mono text-[11px] p-6 text-green-400 h-96 overflow-hidden relative shadow-inner">
+                    <!-- Terminal Header -->
+                    <div class="border-b border-green-900 pb-3 mb-4 flex justify-between opacity-50">
+                        <span>timestamp</span>
+                        <span>event_type</span>
+                        <span>signature_snippet</span>
+                    </div>
+                    <!-- Terminal Content (Dynamicly populated by JS) -->
+                    <div id="rpc-terminal-content" class="space-y-2">
+                        <!-- Dynamic lines will appear here -->
+                    </div>
+                    <!-- Fading mask at bottom -->
+                    <div class="absolute bottom-0 left-0 w-100 h-20 bg-gradient-to-t from-[#0a0a0a] to-transparent"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================= -->
+<!-- Section 2: "Exploded View" Utility map (Creative Animation) -->
+<!-- ============================================= -->
+<section id="exploded-section" class="py-40 relative">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center mb-24">
+            <h2 class="text-5xl md:text-7xl font-bold italic tracking-tighter glow-text hover:opacity-100 opacity-90 transition-opacity">
+                MODULAR ECOSYSTEM
+            </h2>
+            <p class="mt-4 opacity-50 max-w-xl mx-auto">We don't build linear maps; we build interconnected ecosystems. Scroll to assembly the components.</p>
+        </div>
+
+        <div class="relative h-[600px] md:h-[400px]">
+            <!-- Center Core -->
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20">
+                <div class="w-40 h-40 glass-card rounded-full flex items-center justify-center border-4 border-indigo-500/30 group">
+                    <div class="text-6xl group-hover:scale-125 transition-transform">💎</div>
+                </div>
+            </div>
+
+            <!-- Floating Card 1: Community (From Left) -->
+            <div class="floating-card from-left absolute top-10 md:top-0 left-0 md:left-10 z-10">
+                <div class="glass-card p-6 w-64 border border-purple-500/20 hover:border-purple-500/50 transition">
+                    <h4 class="text-lg font-bold mb-2">Community DAO</h4>
+                    <p class="text-xs opacity-60">Governance and proposal voting module. Give holders a true voice.</p>
+                </div>
+            </div>
+
+            <!-- Floating Card 2: Liquidity (From Right) -->
+            <div class="floating-card from-right absolute top-60 md:top-0 right-0 md:right-10 z-10">
+                <div class="glass-card p-6 w-64 border border-blue-500/20 hover:border-blue-500/50 transition">
+                    <h4 class="text-lg font-bold mb-2">Liquidity Lock</h4>
+                    <p class="text-xs opacity-60">Automated multi-sig locking protocols for long-term stability.</p>
+                </div>
+            </div>
+
+            <!-- Floating Card 3: Burn Mechanism (From Left) -->
+            <div class="floating-card from-left absolute bottom-10 md:bottom-0 left-0 md:left-10 z-10">
+                <div class="glass-card p-6 w-64 border border-pink-500/20 hover:border-pink-500/50 transition">
+                    <h4 class="text-lg font-bold mb-2">Hyper Burn</h4>
+                    <p class="text-xs opacity-60">Transaction tax automatically triggers a direct burn to the null address.</p>
+                </div>
+            </div>
+
+            <!-- Floating Card 4: Staking (From Right) -->
+            <div class="floating-card from-right absolute bottom-60 md:bottom-0 right-0 md:right-10 z-10">
+                <div class="glass-card p-6 w-64 border border-green-500/20 hover:border-green-500/50 transition">
+                    <h4 class="text-lg font-bold mb-2">Staking Hub</h4>
+                    <p class="text-xs opacity-60">Reward holders with dynamic APY based on lockup duration.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Additional Styles for the Audit & Roadmap -->
+<style>
+    .audit-scanner {
+        height: 100%;
+        width: 2px;
+        background: linear-gradient(to bottom, transparent, #6366f1, transparent);
+        position: absolute;
+        left: 0;
+        top: 0;
+        animation: scan 3s infinite linear;
+        box-shadow: 0 0 15px #6366f1;
+    }
+
+    @keyframes scan {
+        0% { left: 0%; opacity: 0; }
+        50% { opacity: 1; }
+        100% { left: 100%; opacity: 0; }
+    }
+
+    .roadmap-line {
+        position: absolute;
+        left: 50%;
+        top: 0;
+        bottom: 0;
+        width: 2px;
+        background: rgba(255, 255, 255, 0.05);
+    }
+
+    .roadmap-glow {
+        position: absolute;
+        left: 50%;
+        width: 2px;
+        height: 100px;
+        background: linear-gradient(to bottom, transparent, #a855f7, transparent);
+        filter: blur(4px);
+        transform: translateX(-50%);
+        transition: top 0.1s ease-out;
+    }
+</style>
+
+<!-- ============================================= -->
+<!-- Section 3: The Interactive Audit Lab -->
+<!-- ============================================= -->
+<section class="py-32 bg-black/50">
+    <div class="max-w-7xl mx-auto px-4 text-center mb-16">
+        <h2 class="text-indigo-400 font-mono text-sm mb-2">// SECURITY_PROTOCOL_01</h2>
+        <h3 class="text-4xl font-bold">Battle-Tested Security</h3>
+    </div>
+
+    <div class="max-w-5xl mx-auto glass-card p-1 relative overflow-hidden group">
+        <!-- Scanner Effect -->
+        <div class="audit-scanner"></div>
+        
+        <div class="grid md:grid-cols-2 bg-[#0a0a0a] rounded-[23px] overflow-hidden">
+            <div class="p-8 border-r border-white/5 font-mono text-xs text-indigo-300/50">
+                <div class="mb-2"><span class="text-white">pub fn</span> <span class="text-purple-400">initialize_token</span>(ctx: Context) {</div>
+                <div class="pl-4">let account = &mut ctx.accounts.token_mint;</div>
+                <div class="pl-4 text-green-500/40">// [SAFE] Metadata initialization...</div>
+                <div class="pl-4">account.is_initialized = <span class="text-orange-400">true</span>;</div>
+                <div class="pl-4 text-indigo-400">// Re-entrancy protection active</div>
+                <div class="pl-4">msg!(<span class="text-yellow-200">"Token Created Successfully"</span>);</div>
+                <div>}</div>
+            </div>
+            <div class="p-10 flex flex-col justify-center">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="w-12 h-12 rounded-lg bg-green-500/10 border border-green-500/20 flex items-center justify-center text-green-500">✓</div>
+                    <div>
+                        <h4 class="font-bold">Contract Audit Passed</h4>
+                        <p class="text-xs opacity-50">Zero vulnerabilities in logic flow.</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-lg bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-500">🔒</div>
+                    <div>
+                        <h4 class="font-bold">Liquidity Burn Proof</h4>
+                        <p class="text-xs opacity-50">Automated "Ghost" burn mechanisms.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================= -->
+<!-- Section 4: The Roadmap Pulse (Timeline) -->
+<!-- ============================================= -->
+<section id="roadmap-section" class="py-40 relative">
+    <div class="roadmap-line"></div>
+    <div id="roadmap-glow" class="roadmap-glow"></div>
+
+    <div class="max-w-5xl mx-auto px-4 relative z-10 space-y-32">
+        <!-- Phase 1 -->
+        <div class="flex flex-col md:flex-row items-center gap-8 md:gap-32">
+            <div class="md:w-1/2 text-right">
+                <h4 class="text-indigo-400 font-mono mb-2">PHASE 01</h4>
+                <h3 class="text-3xl font-bold">Foundation & 3D Assets</h3>
+            </div>
+            <div class="w-4 h-4 rounded-full bg-white border-4 border-indigo-500 z-10 shadow-[0_0_20px_rgba(99,102,241,1)]"></div>
+            <div class="md:w-1/2 opacity-40">
+                <p class="text-sm">Developing the "Human Touch" visual core and interactive particle systems.</p>
+            </div>
+        </div>
+
+        <!-- Phase 2 -->
+        <div class="flex flex-col md:flex-row-reverse items-center gap-8 md:gap-32">
+            <div class="md:w-1/2 text-left">
+                <h4 class="text-purple-400 font-mono mb-2">PHASE 02</h4>
+                <h3 class="text-3xl font-bold">Solana Engine Dev</h3>
+            </div>
+            <div class="w-4 h-4 rounded-full bg-white border-4 border-purple-500 z-10 shadow-[0_0_20px_rgba(168,85,247,1)]"></div>
+            <div class="md:w-1/2 text-right opacity-40">
+                <p class="text-sm">Integration of Rust smart contracts and lightning-fast RPC data feeds.</p>
+            </div>
+        </div>
+
+        <!-- Phase 3 -->
+        <div class="flex flex-col md:flex-row items-center gap-8 md:gap-32">
+            <div class="md:w-1/2 text-right">
+                <h4 class="text-pink-400 font-mono mb-2">PHASE 03</h4>
+                <h3 class="text-3xl font-bold">Meme Global Launch</h3>
+            </div>
+            <div class="w-4 h-4 rounded-full bg-white border-4 border-pink-500 z-10 shadow-[0_0_20px_rgba(236,72,153,1)]"></div>
+            <div class="md:w-1/2 opacity-40">
+                <p class="text-sm">Deploying the ultimate landing page and initiating the "Legacy" community burn.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Section 4: Creative Contact Footer -->
+<footer class="relative mt-40 pt-20 pb-10 border-t border-white/5">
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2">
+        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="w-16 h-16 glass-card rounded-full flex items-center justify-center hover:scale-110 transition-transform">
+            <span class="animate-bounce">↑</span>
+        </button>
+    </div>
+    
+    <div class="max-w-7xl mx-auto px-8 grid md:grid-cols-4 gap-12">
+        <div class="col-span-2">
+            <h4 class="text-2xl font-bold glow-text mb-4 text-indigo-400">Ready to launch?</h4>
+            <p class="opacity-50 max-w-sm mb-6">Available for premium Meme Coin projects, Web3 UI/UX, and Custom AI integration.</p>
+            <div class="flex gap-6 grayscale opacity-50 hover:grayscale-0 transition-all">
+                <a href="https://x.com/Harinand_404">X / Twitter</a>
+                <a href="@Harinanddev">Telegram</a>
+                <a href="https://github.com/harinandsindukumar/">GitHub</a>
+            </div>
+        </div>
+        
+        <div>
+            <h5 class="text-sm font-bold uppercase mb-4 opacity-30">Specialties</h5>
+            <ul class="text-sm space-y-2 opacity-60">
+                <li>3D Interactive Dev</li>
+                <li>Glass-morphic Design</li>
+                <li>Solana Programing</li>
+            </ul>
+        </div>
+
+        <div>
+            <h5 class="text-sm font-bold uppercase mb-4 opacity-30">Status</h5>
+            <div class="flex items-center gap-2">
+                <div class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
+                <span class="text-sm opacity-60">Accepting New Clients</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-20 text-center text-[10px] uppercase tracking-[0.5em] opacity-20">
+        &copy; 2026 Legendary Human Touch // Built Offline
+    </div>
+</footer>
+
+    <!-- Visual Divider -->
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-8 pb-40">
+        <div class="glass-card p-8 hover:bg-white/5 transition cursor-default">
+            <h3 class="text-xl font-bold mb-4">3D Particles</h3>
+            <p class="opacity-50 text-sm">Interactive backgrounds that respond to user movement. No heavy video files.</p>
+        </div>
+        <div class="glass-card p-8 hover:bg-white/5 transition cursor-default">
+            <h3 class="text-xl font-bold mb-4">Glass UI</h3>
+            <p class="opacity-50 text-sm">Premium frosted elements that give your project a "legacy" feel instantly.</p>
+        </div>
+        <div class="glass-card p-8 hover:bg-white/5 transition cursor-default">
+            <h3 class="text-xl font-bold mb-4">Privacy-First</h3>
+            <p class="opacity-50 text-sm">Ghost-chat integration. No databases. No tracking. Purely visual excellence.</p>
+        </div>
+    </div>
+
+    <script>
+        // Interactive Confetti for the "Build Now" button
+        function celebrate() {
+            const duration = 3 * 1000;
+            const end = Date.now() + duration;
+
+            (function frame() {
+              confetti({
+                particleCount: 2,
+                angle: 60,
+                spread: 55,
+                origin: { x: 0 },
+                colors: ['#6366f1', '#a855f7']
+              });
+              confetti({
+                particleCount: 2,
+                angle: 120,
+                spread: 55,
+                origin: { x: 1 },
+                colors: ['#6366f1', '#a855f7']
+              });
+
+              if (Date.now() < end) {
+                requestAnimationFrame(frame);
+              }
+            }());
+        }
+
+        // Simple Canvas Particle Logic (Lightweight)
+        const canvas = document.getElementById('bg-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+
+        function init() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            particles = [];
+            for(let i=0; i<100; i++) {
+                particles.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    size: Math.random() * 2,
+                    speedX: (Math.random() - 0.5) * 0.5,
+                    speedY: (Math.random() - 0.5) * 0.5
+                });
+            }
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            ctx.fillStyle = 'rgba(255, 255, 255, 0.2)';
+            particles.forEach(p => {
+                p.x += p.speedX;
+                p.y += p.speedY;
+                if(p.x < 0 || p.x > canvas.width) p.speedX *= -1;
+                if(p.y < 0 || p.y > canvas.height) p.speedY *= -1;
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                ctx.fill();
+            });
+            requestAnimationFrame(animate);
+        }
+
+        window.addEventListener('resize', init);
+        init();
+        animate();
+        const observerOptions = {
+    threshold: 0.1
+};
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.style.opacity = "1";
+            entry.target.style.transform = "translateY(0)";
+        }
+    });
+}, observerOptions);
+
+document.querySelectorAll('section, .glass-card').forEach(el => {
+    el.style.opacity = "0";
+    el.style.transform = "translateY(50px)";
+    el.style.transition = "all 0.8s ease-out";
+    observer.observe(el);
+});
+// =============================================
+// JS for Dynamic Animations
+// =============================================
+
+// 1. Solana RPC Simulator Logic
+const terminal = document.getElementById('rpc-terminal-content');
+const sigChars = "abcdefghijklmnopqrstuvwxyz0123456789";
+
+function generateSignature() {
+    let sig = "";
+    for (let i = 0; i < 16; i++) {
+        sig += sigChars.charAt(Math.floor(Math.random() * sigChars.length));
+    }
+    return sig + "...";
+}
+
+function addTerminalLine() {
+    const now = new Date().toISOString().split('T')[1].split('.')[0]; // Only HH:MM:SS
+    const events = ["BLOCK_COMMIT", "TX_CONFIRMED", "PROGRAM_LOG", "METADATA_UPD"];
+    const event = events[Math.floor(Math.random() * events.length)];
+    const signature = generateSignature();
+
+    const line = document.createElement('div');
+    line.className = "flex justify-between opacity-0 translate-y-2 transition-all duration-300";
+    line.innerHTML = `
+        <span class="opacity-50">${now}</span>
+        <span class="${event === 'BLOCK_COMMIT' ? 'text-indigo-300' : 'text-green-300'}">${event}</span>
+        <span class="opacity-70">${signature}</span>
+    `;
+
+    terminal.prepend(line); // Add to top
+    
+    // Animate the new line in
+    setTimeout(() => {
+        line.classList.remove('opacity-0', 'translate-y-2');
+    }, 10);
+
+    // Remove old lines to keep performance
+    if (terminal.children.length > 15) {
+        terminal.removeChild(terminal.lastChild);
+    }
+}
+
+// Start the simulator (update every 500ms)
+setInterval(addTerminalLine, 500);
+
+
+// 2. "Exploded View" Scroll-Trigger
+const explodedObserverOptions = {
+    threshold: 0.4 // Trigger when 40% of the section is visible
+};
+
+const explodedObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('exploded-view-active');
+            // We can unobserve if we only want the animation to run once
+            // explodedObserver.unobserve(entry.target); 
+        } else {
+            // Optional: Remove class to make it re-animate on scroll back
+            // entry.target.classList.remove('exploded-view-active');
+        }
+    });
+}, explodedObserverOptions);
+
+// Observe the container element
+explodedObserver.observe(document.getElementById('exploded-section'));
+window.addEventListener('scroll', () => {
+    const roadmap = document.getElementById('roadmap-section');
+    const glow = document.getElementById('roadmap-glow');
+    
+    const rect = roadmap.getBoundingClientRect();
+    const scrollPosition = window.innerHeight / 2; // Mid-screen point
+    
+    if (rect.top < scrollPosition && rect.bottom > scrollPosition) {
+        const offset = scrollPosition - rect.top;
+        glow.style.top = `${offset}px`;
+        glow.style.opacity = "1";
+    } else {
+        glow.style.opacity = "0";
+    }
+});
+    </script>
+</body>
+</html>
